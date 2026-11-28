@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hussein Ayyed — Backend Developer (Go)</title>
+  <meta name="description" content="Hussein Ayyed, backend developer from Iraq working primarily in Go. Interested in microservices, distributed systems and backend infrastructure." />
+  <meta name="author" content="Hussein Ayyed" />
+  <meta property="og:title" content="Hussein Ayyed — Backend Developer" />
+  <meta property="og:description" content="Building backend services, reusable infrastructure, and performance-focused software." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#0b0d10" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Hussein Ayyed, back to top">~/hussein<span class="caret">_</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#stack">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="mono eyebrow reveal">Backend Developer · <span class="origin">Iraq <img class="flag" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg/1f1ee-1f1f6.svg" alt="Iraqi flag" width="24" height="24" /></span></p>
+          <h1 class="hero__title reveal">Hussein Ayyed</h1>
+          <p class="hero__tagline reveal">Building backend services, reusable infrastructure, and performance-focused software.</p>
+          <p class="hero__lead reveal">I work primarily in <strong class="go">Go</strong>, with an interest in microservices, distributed systems and the infrastructure that keeps backend services reliable.</p>
+          <div class="hero__actions reveal">
+            <a href="#projects" class="btn btn--primary">Explore projects</a>
+            <a href="https://github.com/husseinayyed" class="btn" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="#contact" class="btn btn--ghost">Contact</a>
+          </div>
+        </div>
+        <aside class="hero__card reveal" aria-label="Primary language">
+          <p class="mono label">primary_language</p>
+          <p class="hero__go">Go</p>
+          <pre class="mono code" aria-hidden="true"><span class="k">package</span> main
+
+<span class="k">func</span> <span class="f">main</span>() {
+  <span class="c">// build · test · understand · improve</span>
+}</pre>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <h2 class="section__title reveal" id="about-title"><span class="mono num">01</span>About</h2>
+        <div class="prose reveal">
+          <p>I'm a backend developer focused on Go, with programming experience in C++. I'm interested in how distributed systems work, how services communicate, and how reliable, scalable backend infrastructure is designed.</p>
+          <p>I enjoy building real software, exploring architectural trade-offs, and solving engineering problems involving performance, caching, databases, and concurrency.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <h2 class="section__title reveal" id="stack-title"><span class="mono num">02</span>Tech Stack</h2>
+        <div class="stack">
+          <div class="stack__primary reveal">
+            <p class="mono label">Primary language</p>
+            <p class="stack__go">Go</p>
+            <p class="muted">My main language for backend services and infrastructure.</p>
+          </div>
+          <div class="stack__groups">
+            <div class="group reveal">
+              <h3 class="mono label">Familiar with</h3>
+              <ul class="tags"><li>C++</li></ul>
+            </div>
+            <div class="group reveal">
+              <h3 class="mono label">Backend &amp; Architecture</h3>
+              <ul class="tags"><li>Microservices Architecture</li><li>REST APIs</li><li>Distributed Systems</li><li>Concurrency</li></ul>
+            </div>
+            <div class="group reveal">
+              <h3 class="mono label">Databases &amp; Messaging</h3>
+              <ul class="tags"><li>MongoDB</li><li>Redis</li><li>Redis Streams</li><li>Asynq</li></ul>
+            </div>
+            <div class="group reveal">
+              <h3 class="mono label">Infrastructure &amp; Tools</h3>
+              <ul class="tags"><li>Linux</li><li>Docker</li><li>Docker Compose</li><li>Nginx</li><li>Git</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section__title reveal" id="projects-title"><span class="mono num">03</span>Featured Projects</h2>
+        <div class="projects">
+          <article class="project reveal">
+            <a class="project__link" href="https://github.com/husseinayyed/twivo-core" target="_blank" rel="noopener" aria-label="Twivo Core repository on GitHub"></a>
+            <p class="mono label">husseinayyed/twivo-core</p>
+            <h3 class="project__title">Twivo Core <span class="arrow" aria-hidden="true">↗</span></h3>
+            <p>Shared Go infrastructure for Twivo applications. Provides reusable backend components for MongoDB and Redis integration, multi-layer caching, Cuckoo Filters, sharding, circuit breakers, and cross-instance cache synchronization.</p>
+            <p class="muted">Designed to reduce duplicated infrastructure code across applications and provide a consistent foundation for backend services.</p>
+            <ul class="tags tags--sm"><li class="tag-go">Go</li><li>MongoDB</li><li>Redis</li></ul>
+          </article>
+          <article class="project reveal">
+            <a class="project__link" href="https://github.com/husseinayyed/twivo-media" target="_blank" rel="noopener" aria-label="Twivo Media repository on GitHub"></a>
+            <p class="mono label">husseinayyed/twivo-media</p>
+            <h3 class="project__title">Twivo Media <span class="arrow" aria-hidden="true">↗</span></h3>
+            <p>A Go-based media processing service designed for secure image uploads, duplicate detection, asynchronous processing, and optimized image delivery.</p>
+            <p class="muted">Uses SeaweedFS for object storage, Redis and Asynq for metadata and background processing, MongoDB for persistent metadata, and imgproxy for image transformation and WebP delivery.</p>
+            <ul class="tags tags--sm"><li class="tag-go">Go</li><li>SeaweedFS</li><li>Redis</li><li>Asynq</li><li>MongoDB</li><li>imgproxy</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interests" aria-labelledby="interests-title">
+      <div class="container">
+        <h2 class="section__title reveal" id="interests-title"><span class="mono num">04</span>What I Enjoy Building</h2>
+        <div class="interests">
+          <div class="interest reveal"><h3>Microservices</h3><p>Designing independent services with clear responsibilities and communication boundaries.</p></div>
+          <div class="interest reveal"><h3>Distributed Systems</h3><p>Exploring synchronization, consistency, fault tolerance, and coordination.</p></div>
+          <div class="interest reveal"><h3>Performance Engineering</h3><p>Understanding bottlenecks, caching, concurrency, and efficient resource usage.</p></div>
+          <div class="interest reveal"><h3>Backend Infrastructure</h3><p>Building reusable components that simplify application development.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section philosophy" aria-labelledby="philo-title">
+      <div class="container">
+        <h2 class="section__title reveal" id="philo-title"><span class="mono num">05</span>Engineering Philosophy</h2>
+        <div class="philo reveal">
+          <blockquote class="quote">I believe great engineering is about finding the right balance between performance, simplicity, and productivity.</blockquote>
+          <div class="prose">
+            <p>I value high performance without sacrificing developer experience. I prefer simple, intuitive interfaces with deeper control available when needed.</p>
+            <p>I'm willing to trade a small amount of performance for significantly better productivity, maintainability, and ease of use.</p>
+            <p>My goal is to build powerful systems that are efficient, practical, and enjoyable to work with.</p>
+          </div>
+        </div>
+        <p class="mono motto reveal">Build it. Test it. Understand it. Improve it.</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container split">
+        <h2 class="section__title reveal" id="contact-title"><span class="mono num">06</span>Contact</h2>
+        <div class="reveal">
+          <p class="prose">Open to conversations about backend engineering, Go and distributed systems.</p>
+          <ul class="contact">
+            <li><span class="mono label">GitHub</span><a href="https://github.com/husseinayyed" target="_blank" rel="noopener">github.com/husseinayyed</a></li>
+            <li><span class="mono label">Email</span><span class="muted">email@example.com — placeholder</span></li>
+            <li><span class="mono label">Instagram</span><a href="https://instagram.com/huayed1" target="_blank" rel="noopener">@huayed1</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner mono">
+      <span>© <span id="year"></span> Hussein Ayyed</span>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="./main.js" defer></script>
+</body>
+</html>
